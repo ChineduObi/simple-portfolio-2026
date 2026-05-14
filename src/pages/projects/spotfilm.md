@@ -1,8 +1,9 @@
 ---
-title: DataAir
-url: http://dan.ma/humbe
-tags: ["react", "javaScript", "axios", "HTML", "SCSS", "CSS"]
-date: 2022
+title: AIDE
+url: https://github.com/ChineduObi/Capstone
+tags: ["Python", "LLMs", "Machine Learning", "Analog IC Design", "FastAPI"]
+date: 2025-2026
 ---
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+AIDE is a capstone project focused on AI-assisted analog circuit design, specifically targeting a two-stage amplifier.
+The goal of the project is to fine-tune and evaluate large language models (LLMs) to generate sizing recommendations from circuit netlists and target specifications (e.g., gain, bandwidth, phase margin, power).

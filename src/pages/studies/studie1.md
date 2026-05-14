@@ -1,15 +1,16 @@
 ---
-title: Bachelor of Science in Criminal Justice
-location: University of California, Los Angeles (UCLA)
-url: http://foeberoz.gm/kuj
-institute: University of California
-date: 1970-1975
+title: Bachelor of Engineering (Computer)
+location: Memorial University of Newfoundland
+url: https://www.mun.ca/
+institute: Memorial University
+date: 2021-2026
 tags:
   [
-    "Criminal Justice",
-    "Law Enforcement",
-    "Legal Studies",
-    "Public Safety",
-    "Court System",
+    "computer architecture",
+    "Data Structure",
+    "Computer Security",
+    "Operating Systems",
+    "Software Engineering",
+    "Digital Logic",
   ]
 ---
