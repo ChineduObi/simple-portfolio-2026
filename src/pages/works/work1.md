@@ -1,14 +1,16 @@
 ---
-title: Senior Detective
-date: 1990 - Present
-url: http://ropibbe.nf/savadru
-location: Los Angeles, California
-org: Los Angeles Police Department (LAPD)
-tags: ["Law Enforcement", "Police Work", "Tactical Operations", "Case Management"]
+title: Software Developer Co-op
+date: September 2025 - December 2025
+url: https://www.anglersolutions.ca/
+location: St. John's, NL
+org: Angler Solutions Inc.
+tags: ["Python", "Backend Development", "API Development", "Cloud Computing", "Software Engineering"]
 ---
 
-- Lead investigations into organized crime, drug trafficking, and high-profile criminal activities.
-- Conducted extensive surveillance operations utilizing advanced equipment and techniques to gather critical intelligence.
-- Collaborated with federal agencies such as the FBI and DEA on joint task forces to dismantle criminal syndicates.
-- Played a pivotal role in numerous undercover operations, successfully infiltrating criminal organizations and gathering actionable evidence for prosecution.
-- Trained and mentored junior officers in surveillance tactics, undercover operations, and tactical maneuvers.
+- Developed backend services and APIs using Python and FastAPI for scalable web applications
+- Built responsive frontend interfaces and components using Vue.js
+- Integrated frontend and backend systems to support efficient data flow and application functionality
+- Worked with Amazon Web Services cloud services for deployment, storage, and application infrastructure
+- Designed and tested RESTful API endpoints for internal engineering and software workflows
+- Collaborated with developers using Git based version control and agile development practices
+- Assisted in debugging, performance optimization, and improving overall software reliability
